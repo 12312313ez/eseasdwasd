@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "lungemacro",
+	"version": "${version}",
+	"name": "Lunge Macro",
+	"description": "Hold a key (R by default) to attack the moment your cooldown is ready, for the fastest possible spear lunges.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.lungemacro.LungeMacro"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
